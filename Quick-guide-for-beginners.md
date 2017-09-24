@@ -51,6 +51,10 @@ Save private key in safe location
 ```
 ./zcash-cli z_sendmany t1eRPBQ6FAagpjbpRmtzXsjsSvGkorAQFSr '[{"amount": 1, "address": "t1f8xsf4U6qxYajSLD6sFLwKj4qyNRtqLk8"}]'
 ```
+or Windows client example
+```
+zcash-cli z_sendmany "t1eRPBQ6FAagpjbpRmtzXsjsSvGkorAQFSr" "[{\"amount\": 0.1, \"address\": \"t1f8xsf4U6qxYajSLD6sFLwKj4qyNRtqLk8\"}]"
+```
 where:
 t1eRPBQ6FAagpjbpRmtzXsjsSvGkorAQFSr - from address
 1 - amount
