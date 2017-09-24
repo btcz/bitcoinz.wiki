@@ -20,15 +20,16 @@ cd bitcoinz-pkg/
 - Create config file
 ```
 mkdir -p ~/.bitcoinz
-echo "addnode=173.212.216.105
+echo "rpcuser=rpc`pwgen 15 1`
+rpcpassword=rpc`pwgen 15 1`" > ~/.bitcoinz/bitcoinz.conf
+````
+Optionally you can add nodes to config file:
+```
+addnode=173.212.216.105
 addnode=[2604:a880:cad:d0::5e39:4001]
 addnode=[2a01:4f8:c0c:3532::2]
 addnode=[2a02:c207:2013:2448::1]
-addnode=37.139.4.84
-addnode=138.197.128.40
-rpcuser=rpc`pwgen 15 1`
-rpcpassword=rpc`pwgen 15 1`" > ~/.bitcoinz/bitcoinz.conf
-````
+``` 
 - Run full node and wait for download all blocks. Full node should be running don't kill it.
 ```
 ./zcashd -exportdir=.
