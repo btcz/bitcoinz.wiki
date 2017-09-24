@@ -7,11 +7,11 @@ sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoco
 ```
 - Download BitcoinZ
 ```
-wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.0.2/bitcoinz1_02_x64_Ubuntu16_04.7z
+wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.0.3/bitcoinz1_03_x64_Ubuntu16_04.zip
 ```
 - Extract BitcoinZ
 ```
-7z x bitcoinz1_02_x64_Ubuntu16_04.7z
+7z x bitcoinz1_03_x64_Ubuntu16_04.zip
 ```
 - Change directory
 ```
