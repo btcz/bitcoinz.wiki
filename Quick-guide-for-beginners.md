@@ -79,6 +79,7 @@ where priv key = Kxnabekc1eXJyT7Pwb23GEvmzjArsHW3EYt93KWzrrL7ncqBoSMK
 
 ***Backup your wallet***
 - copy wallet.dat from ~/.bitcoinz folder to safe locations
+
 In Windows wallet directory is %APPDATA%\BitcoinZ. 
 Run in cmd:
 ```
