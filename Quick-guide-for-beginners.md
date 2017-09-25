@@ -79,6 +79,11 @@ where priv key = Kxnabekc1eXJyT7Pwb23GEvmzjArsHW3EYt93KWzrrL7ncqBoSMK
 
 ***Backup your wallet***
 - copy wallet.dat from ~/.bitcoinz folder to safe locations
+In Windows wallet directory is %APPDATA%\BitcoinZ. 
+Run in cmd:
+```
+cd %APPDATA%\BitcoinZ && explorer .
+```
 - Run the following command & safe walletdata in safe locations
 ```
 ./zcash-cli z_exportwallet walletdata
