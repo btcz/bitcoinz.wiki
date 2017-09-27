@@ -1,1 +1,1 @@
-Welcome to the bitcoinz wiki!
+![BTZ](https://raw.githubusercontent.com/wiki/bitcoinz-pod/bitcoinz/BitcoinZ.png)
