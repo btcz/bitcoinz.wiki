@@ -7,7 +7,8 @@ sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoco
 ```
 - Download BitcoinZ
 ```
-wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.1/bitcoinz1_1_1_x64.zip
+cd ~
+wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.1/bitcoinz1_1_1_x64.zip 
 ```
 - Extract BitcoinZ
 ```
@@ -15,23 +16,16 @@ wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.1/bitcoinz1_
 ```
 - Change directory
 ```
-cd bitcoinz-pkg/
+cd ~/bitcoinz-pkg
 ``` 
 - Create config file
 ```
 mkdir -p ~/.bitcoinz
 echo "rpcuser=rpc`pwgen 15 1`
 rpcpassword=rpc`pwgen 15 1`" > ~/.bitcoinz/bitcoinz.conf
-````
-Optionally you can add nodes to config file:
-```
-addnode=173.212.216.105
-addnode=[2604:a880:cad:d0::5e39:4001]
-addnode=[2a01:4f8:c0c:3532::2]
-addnode=[2a02:c207:2013:2448::1]
-``` 
 - Run full node and wait for download all blocks. Full node should be running don't kill it.
 ```
+cd ~/bitcoinz-pkg
 ./zcashd -exportdir=.
 ```
 - Login to second console & change directory to bitcoinz-pkg
