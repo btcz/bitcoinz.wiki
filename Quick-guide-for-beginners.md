@@ -22,8 +22,8 @@ cd ~/bitcoinz-pkg
 - Create config file
 ```
 mkdir -p ~/.bitcoinz
-echo "rpcuser=rpc`pwgen 15 1`
-rpcpassword=rpc`pwgen 15 1`" > ~/.bitcoinz/bitcoinz.conf
+echo "rpcuser=rpc`pwgen 15 1`" > ~/.bitcoinz/bitcoinz.conf
+echo "rpcpassword=rpc`pwgen 15 1`" >> ~/.bitcoinz/bitcoinz.conf
 ```
 - Run full node and wait for download all blocks. Full node should be running don't kill it.
 ```
@@ -32,7 +32,7 @@ cd ~/bitcoinz-pkg
 ```
 - Login to second console & change directory to bitcoinz-pkg
 ```
-cd bitcoinz-pkg/
+cd ~/bitcoinz-pkg
 ```
 - Get your public BitcoinZ address (taddr)
 ```
