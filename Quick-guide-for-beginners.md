@@ -3,7 +3,7 @@
 - Install Ubuntu 16.04 (or buy VPS in Amazon AWS or Google GCP etc) & login to shell
 - Install packages
 ```bash
-sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python zlib1g-dev wget bsdmainutils automake p7zip-full pwgen 
+sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
 ```
 - Download BitcoinZ
 ```
@@ -14,15 +14,17 @@ wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.1/bitcoinz1_
 ```
 7z x bitcoinz1_1_1_x64.zip
 ```
-- Change directory
+- Change directory & fetch params
 ```
 cd ~/bitcoinz-pkg
+./fetch-params.sh
 ``` 
 - Create config file
 ```
 mkdir -p ~/.bitcoinz
 echo "rpcuser=rpc`pwgen 15 1`
 rpcpassword=rpc`pwgen 15 1`" > ~/.bitcoinz/bitcoinz.conf
+```
 - Run full node and wait for download all blocks. Full node should be running don't kill it.
 ```
 cd ~/bitcoinz-pkg
