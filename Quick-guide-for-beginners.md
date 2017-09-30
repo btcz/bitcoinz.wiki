@@ -3,6 +3,7 @@
 - Install Ubuntu 16.04 (or buy VPS in Amazon AWS or Google GCP etc) & login to shell
 - Install packages
 ```bash
+sudo apt update
 sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
 ```
 - Download BitcoinZ
