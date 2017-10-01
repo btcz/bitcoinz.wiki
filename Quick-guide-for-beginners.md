@@ -1,4 +1,13 @@
 - Install Ubuntu 16.04 (or buy VPS in Amazon AWS or Google GCP etc) & login to shell
+
+## Run BitcoinZ full node
+### Quick install script (Ubuntu 16.04 tested)
+```
+wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/get-bitcoinz.sh
+chmod +x get-bitcoinz.sh
+./get-bitcoinz.sh
+```
+### Install manually
 - Install packages
 ```bash
 sudo apt update
@@ -9,7 +18,7 @@ sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
 cd ~
 wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.1/bitcoinz1_1_1_x64.zip 
 ```
-- Extract BitcoinZ
+- Extract BitcoinZ 
 ```
 7z x bitcoinz1_1_1_x64.zip
 ```
@@ -28,8 +37,10 @@ echo "rpcpassword=rpc`pwgen 15 1`" >> ~/.bitcoinz/bitcoinz.conf
 ```
 cd ~/bitcoinz-pkg
 ./zcashd -exportdir=.
+
+## BitcoinZ commands
 ```
-- Login to second console & change directory to bitcoinz-pkg
+- Login to console & change directory to bitcoinz-pkg
 ```
 cd ~/bitcoinz-pkg
 ```
