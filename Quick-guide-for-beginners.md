@@ -40,7 +40,7 @@ cd ~/bitcoinz-pkg
 ./zcashd -exportdir=.
 ```
 
-### Setup BitcoinZ as a service
+### Setup BitcoinZ as a service for current user
 ```
 wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/setup-bitcoinz-service.sh
 chmod +x setup-bitcoinz-service.sh
