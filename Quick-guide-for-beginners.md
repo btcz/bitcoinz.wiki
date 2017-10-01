@@ -44,7 +44,7 @@ cd ~/bitcoinz-pkg
 ```
 wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/setup-bitcoinz-service.sh
 chmod +x setup-bitcoinz-service.sh
-./setup-bitcoinz-service.sh $USER
+sudo ./setup-bitcoinz-service.sh $USER
 ```
 Service status:
 ```
