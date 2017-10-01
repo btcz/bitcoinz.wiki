@@ -4,7 +4,7 @@ Requirements:
 ## Run BitcoinZ full node
 ### Quick install script (Ubuntu 16.04 tested)
 ```
-wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/get-bitcoinz.sh
+wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/get-bitcoinz.sh -O get-bitcoinz.sh
 chmod +x get-bitcoinz.sh
 ./get-bitcoinz.sh
 ```
@@ -42,7 +42,7 @@ cd ~/bitcoinz-pkg
 
 ### Setup BitcoinZ as a service for current user
 ```
-wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/setup-bitcoinz-service.sh
+wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/setup-bitcoinz-service.sh -O setup-bitcoinz-service.sh
 chmod +x setup-bitcoinz-service.sh
 sudo ./setup-bitcoinz-service.sh $USER
 ```
