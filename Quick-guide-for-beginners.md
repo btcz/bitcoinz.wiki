@@ -1,3 +1,4 @@
+Requirements: 
 - Install Ubuntu 16.04 (or buy VPS in Amazon AWS or Google GCP etc) & login to shell
 
 ## Run BitcoinZ full node
