@@ -38,6 +38,7 @@ echo "rpcpassword=rpc`pwgen 15 1`" >> ~/.bitcoinz/bitcoinz.conf
 ```
 cd ~/bitcoinz-pkg
 ./zcashd -exportdir=.
+```
 
 ### Setup BitcoinZ as a service
 ```
