@@ -1,4 +1,7 @@
-Requirements: 
+**Keep running full node to strengthen the BitcoinZ network. 
+Backup your wallet in many locations & safe your coins offline.**
+
+Prerequisites: 
 - Install Ubuntu 16.04 (or buy VPS in Amazon AWS or Google GCP etc) & login to shell
 
 ## Run BitcoinZ full node
