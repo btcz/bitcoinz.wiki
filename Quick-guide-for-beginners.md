@@ -4,14 +4,32 @@ Prerequisites:
 - Install Ubuntu 16.04 (or buy VPS in Amazon AWS or Google GCP etc) & login to shell
 
 ## Run BitcoinZ full node
-### Quick install script (Ubuntu 16.04 tested)
+
+### Installation
+
+#### Install from deb package (Ubuntu 16.04 tested)
+```
+cd ~
+wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.3/bitcoinz-1.1.3-416d140-amd64.deb
+sudo dpkg -i bitcoinz-1.1.3-416d140-amd64.deb
+zcash-fetch-params
+# Create config only if it is not already created
+mkdir -p ~/.bitcoinz
+echo "rpcuser=rpc" > ~/.bitcoinz/bitcoinz.conf
+echo "rpcpassword=rpc" >> ~/.bitcoinz/bitcoinz.conf
+# Run BitcoinZ
+zcashd
+```
+
+#### Install script (Ubuntu 16.04 tested)
 ```
 cd ~
 wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/get-bitcoinz.sh -O get-bitcoinz.sh
 chmod +x get-bitcoinz.sh
 ./get-bitcoinz.sh
 ```
-### Install manually
+
+#### Install manually
 - Install packages
 ```bash
 sudo apt update
