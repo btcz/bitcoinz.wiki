@@ -9,14 +9,16 @@ Prerequisites:
 
 #### Install from deb package (Ubuntu 16.04 tested)
 ```
+sudo apt update
+sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
 cd ~
 wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.3/bitcoinz-1.1.3-416d140-amd64.deb
 sudo dpkg -i bitcoinz-1.1.3-416d140-amd64.deb
 zcash-fetch-params
 # Create config only if it is not already created
 mkdir -p ~/.bitcoinz
-echo "rpcuser=rpc" > ~/.bitcoinz/bitcoinz.conf
-echo "rpcpassword=rpc" >> ~/.bitcoinz/bitcoinz.conf
+echo "rpcuser=rpc`pwgen 15 1`" > ~/.bitcoinz/bitcoinz.conf
+echo "rpcpassword=rpc`pwgen 15 1`" >> ~/.bitcoinz/bitcoinz.conf
 # Run BitcoinZ
 zcashd
 ```
