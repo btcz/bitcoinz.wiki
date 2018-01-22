@@ -38,11 +38,11 @@ sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
 - Download BitcoinZ
 ```
 cd ~
-wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.1/bitcoinz1_1_1_x64.zip 
+wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.3/bitcoinz1_1_3_x64.zip
 ```
 - Extract BitcoinZ 
 ```
-7z x bitcoinz1_1_1_x64.zip
+7z x bitcoinz*_x64.zip
 ```
 - Change directory & fetch params
 ```
