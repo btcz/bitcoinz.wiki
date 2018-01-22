@@ -10,7 +10,7 @@ Prerequisites:
 #### Install from deb package (Ubuntu 16.04 tested)
 ```
 sudo apt update
-sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
+sudo apt-get install libc6-dev g++-multilib python pwgen
 cd ~
 wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.3/bitcoinz-1.1.3-416d140-amd64.deb
 sudo dpkg -i bitcoinz-1.1.3-416d140-amd64.deb
