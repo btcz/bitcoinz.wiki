@@ -13,7 +13,7 @@ sudo apt update
 sudo apt-get install libc6-dev g++-multilib python pwgen
 cd ~
 wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.3/bitcoinz-1.1.3-416d140-amd64.deb
-sudo dpkg -i bitcoinz-1.1.3-416d140-amd64.deb
+sudo dpkg -i bitcoinz*.deb
 zcash-fetch-params
 # Create config only if it is not already created
 mkdir -p ~/.bitcoinz
