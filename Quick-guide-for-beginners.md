@@ -12,7 +12,7 @@ Prerequisites:
 sudo apt update
 sudo apt-get install libc6-dev g++-multilib python pwgen
 cd ~
-wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.3/bitcoinz-1.1.3-416d140-amd64.deb
+wget https://github.com/btcz/bitcoinz/releases/download/1.1.3/bitcoinz-1.1.3-416d140-amd64.deb
 sudo dpkg -i bitcoinz*.deb
 zcash-fetch-params
 # Create config only if it is not already created
@@ -26,7 +26,7 @@ zcashd
 #### Install script (Ubuntu 16.04 tested)
 ```
 cd ~
-wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/get-bitcoinz.sh -O get-bitcoinz.sh
+wget https://raw.githubusercontent.com/btcz/bitcoinz/master/zcutil/get-bitcoinz.sh -O get-bitcoinz.sh
 chmod +x get-bitcoinz.sh
 ./get-bitcoinz.sh
 ```
@@ -40,7 +40,7 @@ sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
 - Download BitcoinZ
 ```
 cd ~
-wget https://github.com/bitcoinz-pod/bitcoinz/releases/download/1.1.3/bitcoinz1_1_3_x64.zip
+wget https://github.com/btcz/bitcoinz/releases/download/1.1.3/bitcoinz1_1_3_x64.zip
 ```
 - Extract BitcoinZ 
 ```
@@ -65,7 +65,7 @@ cd ~/bitcoinz-pkg
 
 ### Setup BitcoinZ as a service for current user
 ```
-wget https://raw.githubusercontent.com/bitcoinz-pod/bitcoinz/master/zcutil/setup-bitcoinz-service.sh -O setup-bitcoinz-service.sh
+wget https://raw.githubusercontent.com/btcz/bitcoinz/master/zcutil/setup-bitcoinz-service.sh -O setup-bitcoinz-service.sh
 chmod +x setup-bitcoinz-service.sh
 sudo ./setup-bitcoinz-service.sh $USER
 ```
