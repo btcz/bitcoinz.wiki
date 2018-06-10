@@ -12,7 +12,7 @@ Prerequisites:
 sudo apt update
 sudo apt-get install libc6-dev g++-multilib python pwgen
 cd ~
-wget https://github.com/btcz/bitcoinz/releases/download/1.1.3/bitcoinz-1.1.3-416d140-amd64.deb
+wget https://github.com/btcz/bitcoinz/releases/download/1.2.1/bitcoinz-1.2.1-7959b28-amd64.deb
 sudo dpkg -i bitcoinz*.deb
 zcash-fetch-params
 # Create config only if it is not already created
@@ -40,7 +40,7 @@ sudo apt-get install libc6-dev g++-multilib python p7zip-full pwgen
 - Download BitcoinZ
 ```
 cd ~
-wget https://github.com/btcz/bitcoinz/releases/download/1.1.3/bitcoinz1_1_3_x64.zip
+wget https://github.com/btcz/bitcoinz/releases/download/1.2.1/bitcoinz1_2_1_x64.zip
 ```
 - Extract BitcoinZ 
 ```
